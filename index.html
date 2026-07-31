@@ -1,872 +1,537 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Portfolio - Eduardo Galván</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Eduardo Galván · Data Engineer</title>
+  <meta name="description" content="Portafolio de José Eduardo Galván Salvador, Cloud Data Engineer especializado en Azure, AWS y Big Data.">
+  <meta name="theme-color" content="#0a0e14">
 
-  <!-- Favicons -->
-  <link href="assets/img/portfolio.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="assets/img/portfolio.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <script src="https://code.iconify.design/3/3.1.1/iconify.min.js"></script>
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
-
-  <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Personal
-  * Updated: Mar 10 2023 with Bootstrap v5.2.3
-  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
 <body>
 
-  <!-- ======= Header ======= -->
-  <header id="header">
-    <div class="container">
+  <a class="skip-link" href="#inicio">Ir al contenido</a>
 
-      <h1><a href="index.html">José Eduardo Galván Salvador</a></h1>
-      <!-- Uncomment below if you prefer to use an image logo -->
-      <!-- <a href="index.html" class="mr-auto"><img src="assets/img/logo.png" alt="" class="img-fluid"></a> -->
-      <h2>Soy un apasionado del <span style="color: #83ecd5;">Big Data</span> de Perú</h2>
+  <!-- ======= Nav ======= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        EG<span>.</span></a>
 
-      <nav id="navbar" class="navbar">
-        <ul>
-          <li><a class="nav-link active" href="#header">Inicio</a></li>
-          <li><a class="nav-link" href="#about">Sobre mí</a></li>
-          <li><a class="nav-link" href="#resume">Curriculum</a></li>
-          <li><a class="nav-link" href="#services">Portafolio de Proyectos</a></li>
-          <!--<li><a class="nav-link" href="#portfolio">Portfolio</a></li>-->
-          <li><a class="nav-link" href="#contact">Contáctame</a></li>
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#inicio" class="nav-link"><span class="nav-index">01.</span> Inicio</a></li>
+          <li><a href="#sobre-mi" class="nav-link"><span class="nav-index">02.</span> Sobre mí</a></li>
+          <li><a href="#experiencia" class="nav-link"><span class="nav-index">03.</span> Experiencia</a></li>
+          <li><a href="#proyectos" class="nav-link"><span class="nav-index">04.</span> Proyectos</a></li>
+          <li><a href="#habilidades" class="nav-link"><span class="nav-index">05.</span> Habilidades</a></li>
+          <li><a href="#contacto" class="nav-link"><span class="nav-index">06.</span> Contacto</a></li>
         </ul>
-        <i class="bi bi-list mobile-nav-toggle"></i>
-      </nav><!-- .navbar -->
+      </nav>
 
-      <div class="social-links">
-        <a href="https://github.com/jegs08" target="_blank" class="github"><i class="bi bi-github"></i></a>
-        <!--<a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>-->
-        <a href="https://www.linkedin.com/in/eduardo-galvan1208/" target="_blank" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      <div class="nav-actions">
+        <a href="https://github.com/jegs08" target="_blank" rel="noopener" class="icon-link" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/eduardo-galvan1208/" target="_blank" rel="noopener" class="icon-link" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
       </div>
-
     </div>
-  </header><!-- End Header -->
+  </header>
 
-  <!-- ======= About Section ======= -->
-  <section id="about" class="about">
+  <main>
 
-    <!-- ======= About Me ======= -->
-    <div class="about-me container">
+    <!-- ======= Hero ======= -->
+    <section class="hero" id="inicio">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-container">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">Hola, mi nombre es</p>
+          <h1 class="hero-name">José Eduardo<br>Galván Salvador</h1>
+          <p class="hero-role">Cloud Data Engineer &middot; <span id="typed-role">Big Data</span><span class="cursor" aria-hidden="true">&nbsp;</span></p>
+          <p class="hero-lead">
+            Diseño y optimizo pipelines de datos en Azure y AWS para el sector financiero.
+            Actualmente en Indra Perú para el <strong>Banco de Crédito del Perú</strong>, reduciendo tiempos de
+            procesamiento y fortaleciendo la calidad y el gobierno de los datos.
+          </p>
+          <div class="hero-cta">
+            <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+            <a href="#contacto" class="btn btn-ghost">Contáctame</a>
+          </div>
+        </div>
 
-      <div class="section-title">
-        <h2>Sobre mí</h2>
-        <p>Conoce más sobre mí</p>
+        <div class="terminal reveal" aria-hidden="true">
+          <div class="terminal-header">
+            <span class="terminal-dot dot-red"></span>
+            <span class="terminal-dot dot-yellow"></span>
+            <span class="terminal-dot dot-green"></span>
+            <span class="terminal-title">eduardo@portfolio: ~</span>
+          </div>
+          <div class="terminal-body">
+            <p class="terminal-line"><span class="prompt">$</span> whoami</p>
+            <p class="terminal-out">jose_eduardo_galvan — Cloud Data Engineer</p>
+            <p class="terminal-line"><span class="prompt">$</span> cat stack.txt</p>
+            <p class="terminal-out">Azure · AWS · PySpark · SQL · Databricks · Airflow</p>
+            <p class="terminal-line"><span class="prompt">$</span> cat clientes.txt</p>
+            <p class="terminal-out">BCP · Interbank · RIMAC · América Móvil</p>
+            <p class="terminal-line"><span class="prompt">$</span> <span class="terminal-blink">&nbsp;</span></p>
+          </div>
+        </div>
       </div>
 
-      <div class="row">
-        <div class="col-lg-4" data-aos="fade-right">
-          <img src="assets/img/Eduardo_1.png" class="img-fluid" alt="">
+      <a href="#sobre-mi" class="scroll-hint" aria-label="Bajar a la siguiente sección">
+        <span></span> scroll
+      </a>
+    </section>
+
+    <!-- ======= About ======= -->
+    <section class="section" id="sobre-mi">
+      <div class="section-container">
+        <h2 class="section-title reveal"><span class="section-num">02.</span> Sobre mí</h2>
+
+        <div class="about-grid">
+          <div class="about-avatar reveal">
+            <div class="avatar-ring">
+              <img src="assets/img/Eduardo_1.png" alt="Foto de perfil" class="avatar-img">
+            </div>
+            <p class="avatar-caption">Lima, Perú 🇵🇪</p>
+          </div>
+
+          <div class="about-text reveal">
+            <h3 class="about-heading">Bachiller en Ingeniería de Sistemas</h3>
+            <p>
+              Data Engineer especializado en ingeniería de datos para el sector financiero, con más de
+              3 años diseñando y optimizando soluciones ETL/ELT sobre Azure y AWS para BCP e Interbank.
+              Experiencia en Data Quality, Data Management, observabilidad y optimización del rendimiento
+              de pipelines, contribuyendo a la reducción de tiempos de procesamiento y costos operativos.
+            </p>
+            <p>
+              Manejo de servicios AWS (Lambda, DynamoDB, Keyspaces y Kinesis/Kafka), control de versiones
+              con GitHub, automatización de despliegues con Jenkins y administración de entornos mediante
+              terminal Linux. Participé en proyectos para BCP, Interbank, RIMAC y América Móvil,
+              desarrollando soluciones de datos confiables, escalables y alineadas con prácticas de
+              gobierno y seguridad de la información.
+            </p>
+            <p>
+              Cuento con gran facilidad de adaptación en nuevos entornos y capacidad para liderar
+              proyectos. Mi objetivo es seguir desarrollándome profesionalmente en el campo del Big Data.
+            </p>
+
+            <ul class="fact-grid">
+              <li class="fact-item"><i class="bi bi-cake2"></i><span><strong>Cumpleaños</strong>08 dic. 1998</span></li>
+              <li class="fact-item"><i class="bi bi-geo-alt"></i><span><strong>Ciudad</strong>Lima, Perú</span></li>
+              <li class="fact-item"><i class="bi bi-mortarboard"></i><span><strong>Grado</strong>Bachiller</span></li>
+              <li class="fact-item"><i class="bi bi-translate"></i><span><strong>Inglés</strong>ICPNA</span></li>
+            </ul>
+          </div>
         </div>
-        <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-          <h3>Bachiller en Ingeniería de Sistemas</h3> <!--UI/UX &amp; Graphic Designer-->
-          <p class="fst-italic">
-            Bachiller de la carrera de Ingeniería de Sistemas con 2 año de experiencia en el área de tecnologías de información, involucrado en procesos de automatización de procesos, soporte, gestión y optimización. Me destaco en la elaboración de propuestas de valor en tareas de diseño, implementación, modelado y mantenimiento de soluciones Business Intelligence, dashboards y reportes. Participé en la creación de un Data Warehouse en un proyecto importante, colaborando efectivamente en equipo con mis compañeros. Esto me ha permitido mejorar mi comprensión en el manejo de grandes volúmenes de datos y en la toma de decisiones basada en análisis de datos. Poseo sólidos conocimientos en Excel, SQL, ETL, Big Data, Análisis de datos, Python, AWS, Azure con dominio avanzado de las herramientas SQL Server,SSIS, Power BI y Visual Studio Code. Destaco por mi capacidad de liderazgo, trabajo en equipo, proactividad, comunicación y adaptabilidad para realizar trabajos bajo presión.
-          </p>
-          <div class="row">
-            <div class="col-lg-6">
-              <ul>
-                <li><i class="bi bi-chevron-right"></i> <strong>Cumpleaños:</strong> <span>08 Dic 1998</span></li>
-                <!--<li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>www.example.com</span></li>
-                <li><i class="bi bi-chevron-right"></i> <strong>Teléfono:</strong> <span>+123 456 7890</span></li>-->
-                <li><i class="bi bi-chevron-right"></i> <strong>Ciudad:</strong> <span>Lima, Perú</span></li>
+      </div>
+    </section>
+
+    <!-- ======= Experience ======= -->
+    <section class="section section-alt" id="experiencia">
+      <div class="section-container">
+        <h2 class="section-title reveal"><span class="section-num">03.</span> Experiencia laboral</h2>
+
+        <div class="timeline">
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <h3>Cloud Data Engineer</h3>
+                <span class="timeline-date">Oct. 2024 — Actualidad</span>
+              </div>
+              <p class="timeline-company">
+                <img src="assets/img/portfolio/bcp_logo.png" alt="Logo BCP" class="company-logo">
+                Indra Perú S.A. <span>· Cliente: Banco de Crédito del Perú S.A.</span>
+              </p>
+              <ul class="timeline-list">
+                <li>Reduje en un <strong>80%</strong> los tiempos de ejecución de procesos batch en Azure Databricks, optimizando pipelines ETL/ELT con PySpark, Spark SQL y estrategias de particionamiento.</li>
+                <li>Moderniqué la integración de datos migrando cargas desde Oracle hacia Azure Data Lake (ADLS Gen2) mediante Azure Data Factory y Databricks, incrementando trazabilidad y disponibilidad.</li>
+                <li>Incrementé la confiabilidad de la información incorporando controles automáticos de integridad, completitud y consistencia en procesos PySpark, reduciendo reprocesos.</li>
+                <li>Fortalecí el Data Management de activos críticos aplicando control de versiones con GitHub y prácticas de trazabilidad alineadas a estándares corporativos de gobierno de datos.</li>
+                <li>Aseguré la continuidad operativa monitoreando y ejecutando jobs en Azure mediante terminal Linux, revisando logs y resolviendo incidencias.</li>
+                <li>Coordiné con equipos multidisciplinarios el cumplimiento de estándares de seguridad, arquitectura y regulación.</li>
               </ul>
             </div>
-            <div class="col-lg-6">
-              <ul>
-                <li><i class="bi bi-chevron-right"></i> <strong>Edad:</strong> <span>25</span></li>
-                <li><i class="bi bi-chevron-right"></i> <strong>Grado:</strong> <span>Bachiller</span></li>
-                <!--<li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>email@example.com</span></li>
-                <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>-->
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <h3>Cloud Data Engineer</h3>
+                <span class="timeline-date">Nov. 2023 — Oct. 2024</span>
+              </div>
+              <p class="timeline-company">
+                <img src="assets/img/portfolio/interbank_logo.png" alt="Logo Interbank" class="company-logo">
+                DW Consulware S.A. <span>· Cliente: Interbank S.A.</span></p>
+              <ul class="timeline-list">
+                <li>Ejecuté exitosamente la migración de procesos ETL desde Teradata hacia AWS, modernizando pipelines y asegurando la continuidad operativa de procesos críticos para el Comité de Cobranzas.</li>
+                <li>Implementé campañas en tiempo real con AWS Lambda, DynamoDB, Keyspaces y Kinesis/Kafka, habilitando procesamiento de eventos de baja latencia para apps web y móviles.</li>
+                <li>Mejoré la confiabilidad de los procesos de negocio incorporando validaciones y estandarizando la lógica, reduciendo incidencias en la ejecución de ETL.</li>
+                <li>Centralicé fuentes de datos con pipelines en Azure Data Factory hacia ADLS Gen2, habilitando información consistente para reportería y análisis.</li>
+                <li>Automaticé el despliegue de APIs y endpoints para modelos predictivos con AWS Lambda e integración continua, reduciendo tiempos de liberación.</li>
+                <li>Administré procesos batch en la nube vía terminal Linux, validando ejecuciones y resolviendo incidencias operativas.</li>
               </ul>
             </div>
-          </div>
-          <p>
-            Cuento con gran facilidad de adaptación en nuevos entornos y tengo la capacidad de liderar proyectos. Mi objetivo es desarrollarme profesionalmente en el campo de BIG DATA.
-          </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <h3>Analista de Migración — BI</h3>
+                <span class="timeline-date">May. 2023 — Oct. 2023</span>
+              </div>
+              <p class="timeline-company">
+                <img src="assets/img/portfolio/rimac-seguros.png" alt="Logo Choucair Testing" class="company-logo">
+                Choucair Testing S.A. <span>· Cliente: RIMAC Seguros y Reaseguros S.A.</span></p>
+              <ul class="timeline-list">
+                <li>Desarrollé casos de prueba con scripts SQL en BigQuery para validar procesos ETL, optimizando su ejecución y asegurando la calidad e integridad de los datos.</li>
+                <li>Logré reducir en un <strong>100%</strong> las incidencias y errores en los datos, contribuyendo a la implementación de un nuevo entorno de BI dentro del data lake en GCP.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <h3>Practicante de Soporte a Clientes</h3>
+                <span class="timeline-date">Set. 2022 — Abr. 2023</span>
+              </div>
+              <p class="timeline-company">
+                <img src="assets/img/portfolio/america_movil_logo.webp" alt="Logo America Movil" class="company-logo">América Móvil Perú SAC</p>
+              <ul class="timeline-list">
+                <li>Gestioné casos críticos e incidencias en los aplicativos de la empresa, dando seguimiento a solicitudes para informar el estatus a los canales de venta.</li>
+                <li>Identifiqué oportunidades de mejora en los procesos de validación, contribuyendo a la automatización dentro del área.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <h3>Analista Jr. de Base de Datos</h3>
+                <span class="timeline-date">May. 2021 — Nov. 2021</span>
+              </div>
+              <p class="timeline-company">
+                <img src="assets/img/portfolio/aspat_logo.png" alt="Logo ASPAT" class="company-logo">ASPAT Perú</p>
+              <ul class="timeline-list">
+                <li>Mantuve las bases de datos del área de RR.HH., garantizando integridad, disponibilidad y calidad para informes de asistencia y toma de decisiones.</li>
+                <li>Brindé soporte a la web y al ERP institucional (RR.HH., proyectos, donaciones, contabilidad), resolviendo incidencias reportadas.</li>
+                <li>Reduje en un <strong>60%</strong> las incidencias de la web/ERP e incrementé en <strong>50%</strong> el registro de nuevos colaboradores.</li>
+                <li>Reduje la pérdida de información en un <strong>80%</strong> mediante la normalización completa de las bases de datos.</li>
+              </ul>
+            </div>
+          </article>
+
         </div>
       </div>
+    </section>
 
-    </div><!-- End About Me -->
+    <!-- ======= Projects ======= -->
+    <section class="section" id="proyectos">
+      <div class="section-container">
+        <h2 class="section-title reveal"><span class="section-num">04.</span> Portafolio de proyectos</h2>
 
-    <!-- ======= Counts ======= -->
-    
-    <!-- ======= Skills  ======= -->
-    <div class="skills container">
+        <div class="projects-grid">
 
-      <div class="section-title">
-        <h2>Habilidades</h2>
-      </div>
+          <article class="project-card reveal">
+            <div class="project-head" style="--from:#5eead4; --to:#38bdf8;"><i class="bi bi-bar-chart-line"></i></div>
+            <h3 class="project-title"><a href="https://github.com/jegs08/Analisis_de_Datos_Supermayorista" target="_blank" rel="noopener">Análisis de datos "Supermayorista"</a></h3>
+            <p class="project-desc">Dashboards interactivos con Power BI para el análisis de grandes volúmenes de datos y la toma de decisiones basada en datos.</p>
+            <div class="project-tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Data Viz</span></div>
+            <a class="project-link" href="https://github.com/jegs08/Analisis_de_Datos_Supermayorista" target="_blank" rel="noopener">Ver repositorio <i class="bi bi-arrow-up-right"></i></a>
+          </article>
 
-      <div class="row skills-content">
+          <article class="project-card reveal">
+            <div class="project-head" style="--from:#fca5a5; --to:#f472b6;"><i class="bi bi-diagram-3"></i></div>
+            <h3 class="project-title"><a href="https://github.com/jegs08/Ingenieria_de_Datos_Supermayorista" target="_blank" rel="noopener">Data Mart "Supermayorista" (ETL)</a></h3>
+            <p class="project-desc">Diseño y construcción de un Data Mart bancario: procesos ETL en Integration Services (SSIS) para extraer, transformar y cargar archivos de transacciones.</p>
+            <div class="project-tags"><span class="tag">SSIS</span><span class="tag">SQL Server</span><span class="tag">Data Mart</span></div>
+            <a class="project-link" href="https://github.com/jegs08/Ingenieria_de_Datos_Supermayorista" target="_blank" rel="noopener">Ver repositorio <i class="bi bi-arrow-up-right"></i></a>
+          </article>
 
-        <div class="col-lg-6">
+          <article class="project-card reveal">
+            <div class="project-head" style="--from:#fdba74; --to:#facc15;"><i class="bi bi-hdd-stack"></i></div>
+            <h3 class="project-title"><a href="https://github.com/jegs08/Ingenieria_de_Datos_HADOOP" target="_blank" rel="noopener">Solución BigData "Sakila Films"</a></h3>
+            <p class="project-desc">Procesamiento del dataset de una empresa de films con Hadoop (Sqoop, Hive, HDFS) y visualización de indicadores de negocio en Power BI.</p>
+            <div class="project-tags"><span class="tag">Hadoop</span><span class="tag">Hive</span><span class="tag">Sqoop</span></div>
+            <a class="project-link" href="https://github.com/jegs08/Ingenieria_de_Datos_HADOOP" target="_blank" rel="noopener">Ver repositorio <i class="bi bi-arrow-up-right"></i></a>
+          </article>
 
-          <div class="progress">
-            <span class="skill">Amazon Web Services <i class="val">85%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-          
-          <div class="progress">
-            <span class="skill">Python <i class="val">70%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
+          <article class="project-card reveal">
+            <div class="project-head" style="--from:#a5b4fc; --to:#818cf8;"><i class="bi bi-graph-up-arrow"></i></div>
+            <h3 class="project-title"><a href="https://github.com/jegs08/Analisis_Exploratorio_Datos_Redes_Sociales" target="_blank" rel="noopener">Riesgo de depresión en redes sociales</a></h3>
+            <p class="project-desc">Análisis exploratorio (EDA) de una encuesta a usuarios de redes sociales para un modelo predictivo de clasificación de riesgo de depresión.</p>
+            <div class="project-tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">EDA</span></div>
+            <a class="project-link" href="https://github.com/jegs08/Analisis_Exploratorio_Datos_Redes_Sociales" target="_blank" rel="noopener">Ver repositorio <i class="bi bi-arrow-up-right"></i></a>
+          </article>
 
-          <div class="progress">
-            <span class="skill">SQL <i class="val">95%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
+          <article class="project-card reveal">
+            <div class="project-head" style="--from:#67e8f9; --to:#22d3ee;"><i class="bi bi-lightning-charge"></i></div>
+            <h3 class="project-title"><a href="https://github.com/jegs08/Ingenieria_de_Datos_Databricks" target="_blank" rel="noopener">ETL con Databricks</a></h3>
+            <p class="project-desc">Extracción, transformación y carga de una fuente de datos en línea con Python en Databricks, aplicando procesamiento distribuido a gran escala.</p>
+            <div class="project-tags"><span class="tag">Databricks</span><span class="tag">PySpark</span><span class="tag">Python</span></div>
+            <a class="project-link" href="https://github.com/jegs08/Ingenieria_de_Datos_Databricks" target="_blank" rel="noopener">Ver repositorio <i class="bi bi-arrow-up-right"></i></a>
+          </article>
 
-          <div class="progress">
-            <span class="skill">Git <i class="val">60%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
+          <a class="project-card project-card-more reveal" href="https://github.com/jegs08" target="_blank" rel="noopener">
+            <i class="bi bi-github"></i>
+            <span>Ver todos los repositorios en GitHub</span>
+          </a>
 
-          <div class="progress">
-            <span class="skill">Hadoop <i class="val">30%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">PHP<i class="val">70%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Google Cloud Platform (GCP)<i class="val">20%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="col-lg-6">
-
-          <div class="progress">
-            <span class="skill">Teradata <i class="val">90%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-          
-          <div class="progress">
-            <span class="skill">Power BI <i class="val">70%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">PySpark <i class="val">40%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Integration Services (ETL) <i class="val">85%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Excel(Macros, VBA) <i class="val">90%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Linux <i class="val">50%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Azure <i class="val">80%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </div><!-- End Skills -->
-
-    <!-- ======= Interests ======= -->
-    <div class="interests container">
-
-      <div class="section-title">
-        <h2>Intereses</h2>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-3 col-md-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="logos:microsoft-power-bi" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-store-line" style="color: #ffbb2c;"></i>-->
-            <h3 style="position: relative;left: 40px;">Power BI</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="iconify" data-icon="vscode-icons:file-type-python" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-bar-chart-box-line" style="color: #5578ff;"></i>-->
-            <h3 style="position: relative;left: 40px;">Python</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="iconify" data-icon="logos:hadoop" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-calendar-todo-line" style="color: #e80368;"></i>-->
-            <h3 style="position: relative;left: 40px;">Hadoop</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-lg-0">
-          <div class="icon-box">
-            <i class="iconify" data-icon="simple-icons:databricks" style="font-size: 32px;position: relative;left: 10px; color: #f52d2d;"></i>
-            <!--<i class="ri-paint-brush-line" style="color: #e361ff;"></i>-->
-            <h3 style="position: relative;left: 40px;">Databricks</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="logos:tableau-icon" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">Tableau</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="skill-icons:gcp-light" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-database-2-line" style="color: #47aeff;"></i>-->
-            <h3 style="position: relative;left: 40px;">GCP</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="logos:aws" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-gradienter-line" style="color: #ffa76e;"></i>-->
-            <h3 style="position: relative;left: 40px;">AWS</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="vscode-icons:file-type-azure" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-file-list-3-line" style="color: #11dbcf;"></i>-->
-            <h3 style="position: relative;left: 40px;">Azure</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="simple-icons:googlecolab" style="font-size: 32px;position: relative;left: 10px; color: #c99f45;"></i>
-            <!--<i class="ri-price-tag-2-line" style="color: #4233ff;"></i>-->
-            <h3 style="position: relative;left: 40px;">Colab</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="mdi:git" style="font-size: 32px;position: relative;left: 10px; color: #df5607;"></i>
-            <!--<i class="ri-anchor-line" style="color: #b2904f;"></i>-->
-            <h3 style="position: relative;left: 40px;">Git</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="cib:apache-spark" style="font-size: 32px;position: relative;left: 10px; color: #d3753f;"></i>
-            <!--<i class="ri-disc-line" style="color: #b20969;"></i>-->
-            <h3 style="position: relative;left: 40px;">Spark</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="logos:jupyter" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">Jupyter Notebooks</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="vscode-icons:file-type-mongo" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-base-station-line" style="color: #ff5828;"></i>-->
-            <h3 style="position: relative;left: 40px;">Mongo DB</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="logos:mysql" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">MySQL</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="vscode-icons:file-type-sql" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">SQL Server</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="cib:oracle" style="font-size: 32px;position: relative;left: 10px; color: #f50c0c;"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">Oracle DB</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="logos:postgresql" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">Postgres</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="logos:airflow-icon" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">Airflow</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="logos:visual-studio" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">Visual Studio</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="logos:visual-studio-code" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">Visual Studio Code</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="mdi:microsoft-office" style="font-size: 32px;position: relative;left: 10px; color: #f3642c;"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">Office</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="vscode-icons:file-type-excel" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">Excel</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="simple-icons:scrumalliance" style="font-size: 32px;position: relative;left: 10px; color: #2ccbf3;"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">Scrum</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="iconify" data-icon="logos:laravel" style="font-size: 32px;position: relative;left: 10px"></i>
-            <!--<i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
-            <h3 style="position: relative;left: 40px;">Laravel</h3>
-          </div>
         </div>
       </div>
+    </section>
 
-    </div><!-- End Interests -->
+    <!-- ======= Skills ======= -->
+    <section class="section section-alt" id="habilidades">
+      <div class="section-container">
+        <h2 class="section-title reveal"><span class="section-num">05.</span> Habilidades</h2>
 
-    <!-- ======= Testimonials =======
-    <div class="testimonials container">
-
-      <div class="section-title">
-        <h2>Testimonios</h2>
-      </div>
-
-      <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-        <div class="swiper-wrapper">
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-              <h3>Saul Goodman</h3>
-              <h4>Ceo &amp; Founder</h4>
-            </div>
-          </div> /* End testimonial item */
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-              <h3>Sara Wilsson</h3>
-              <h4>Designer</h4>
-            </div>
-          </div> /* End testimonial item */
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-              <h3>Jena Karlis</h3>
-              <h4>Store Owner</h4>
-            </div>
-          </div> /* End testimonial item */
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-              <h3>Matt Brandon</h3>
-              <h4>Freelancer</h4>
-            </div>
-          </div> /* End testimonial item */
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
-              <h3>John Larson</h3>
-              <h4>Entrepreneur</h4>
-            </div>
-          </div> /* End testimonial item */
-
+        <div class="stack-grid reveal">
+          <div class="stack-item"><span class="stack-name">SQL</span><span class="stack-level">Avanzado</span></div>
+          <div class="stack-item"><span class="stack-name">Azure</span><span class="stack-level">Avanzado</span></div>
+          <div class="stack-item"><span class="stack-name">PySpark</span><span class="stack-level">Avanzado</span></div>
+          <div class="stack-item"><span class="stack-name">Teradata</span><span class="stack-level">Avanzado</span></div>
+          <div class="stack-item"><span class="stack-name">ETL (SSIS)</span><span class="stack-level">Avanzado</span></div>
+          <div class="stack-item"><span class="stack-name">Git</span><span class="stack-level">Avanzado</span></div>
+          <div class="stack-item"><span class="stack-name">Python</span><span class="stack-level">Intermedio</span></div>
+          <div class="stack-item"><span class="stack-name">AWS</span><span class="stack-level">Intermedio</span></div>
+          <div class="stack-item"><span class="stack-name">Power BI</span><span class="stack-level">Intermedio</span></div>
+          <div class="stack-item"><span class="stack-name">Linux</span><span class="stack-level">Intermedio</span></div>
+          <div class="stack-item"><span class="stack-name">Hadoop</span><span class="stack-level">Básico</span></div>
+          <div class="stack-item"><span class="stack-name">GCP</span><span class="stack-level">Básico</span></div>
         </div>
-        <div class="swiper-pagination"></div>
-      </div>
 
-      <div class="owl-carousel testimonials-carousel">
+        <h3 class="toolbox-title reveal">Toolbox &amp; tecnologías</h3>
+        <div class="toolbox reveal">
+          <span class="tool-chip"><span class="iconify" data-icon="logos:microsoft-power-bi"></span>Power BI</span>
+          <span class="tool-chip"><span class="iconify" data-icon="vscode-icons:file-type-python"></span>Python</span>
+          <span class="tool-chip"><span class="iconify" data-icon="logos:hadoop"></span>Hadoop</span>
+          <span class="tool-chip"><span class="iconify" data-icon="simple-icons:databricks" style="color:#ff3621"></span>Databricks</span>
+          <!-- <span class="tool-chip"><span class="iconify" data-icon="logos:tableau-icon"></span>Tableau</span> -->
+          <span class="tool-chip"><span class="iconify" data-icon="skill-icons:gcp-light"></span>GCP</span>
+          <span class="tool-chip"><span class="iconify" data-icon="logos:aws"></span>AWS</span>
+          <span class="tool-chip"><span class="iconify" data-icon="vscode-icons:file-type-azure"></span>Azure</span>
+          <span class="tool-chip"><span class="iconify" data-icon="simple-icons:googlecolab" style="color:#f9ab00"></span>Colab</span>
+          <span class="tool-chip"><span class="iconify" data-icon="mdi:git" style="color:#f05032"></span>Git</span>
+          <span class="tool-chip"><span class="iconify" data-icon="cib:apache-spark" style="color:#e25a1c"></span>Spark</span>
+          <span class="tool-chip"><span class="iconify" data-icon="logos:jupyter"></span>Jupyter</span>
+          <!-- <span class="tool-chip"><span class="iconify" data-icon="vscode-icons:file-type-mongo"></span>MongoDB</span> -->
+          <span class="tool-chip"><span class="iconify" data-icon="logos:mysql"></span>MySQL</span>
+          <span class="tool-chip"><span class="iconify" data-icon="vscode-icons:file-type-sql"></span>SQL Server</span>
+          <span class="tool-chip"><span class="iconify" data-icon="cib:oracle" style="color:#f80000"></span>Oracle DB</span>
+          <!-- <span class="tool-chip"><span class="iconify" data-icon="logos:postgresql"></span>Postgres</span> -->
+          <!-- <span class="tool-chip"><span class="iconify" data-icon="logos:airflow-icon"></span>Airflow</span> -->
+          <span class="tool-chip"><span class="iconify" data-icon="logos:visual-studio-code"></span>VS Code</span>
+        </div>
 
-      </div>
-
-    </div> /* End Testimonials -->
-
-  </section> <!--End About Section -->
-
-  <!-- ======= Resume Section ======= -->
-  <section id="resume" class="resume">
-    <div class="container">
-
-      <div class="section-title">
-        <h2>Curriculum</h2>
-        <p>MIra mi CV</p>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-6">
-          <h3 class="resume-title">Formación</h3>
-          <div class="resume-item pb-0">
+        <h3 class="toolbox-title reveal">Formación &amp; certificaciones</h3>
+        <div class="edu-grid reveal">
+          <div class="edu-card">
+            <img src="assets/img/portfolio/unac_logo.png" alt="Universidad Nacional del Callao" class="edu-logo">
             <h4>Universidad Nacional del Callao</h4>
-            <img src="assets/img/portfolio/unac_logo.png" width="70" height="90" >
-            <h5>Ago.2017 – Ago. 2022.</h5>
-            <!--<p><em>Ago.2017 – Ago. 2022.</em></p>-->
-            <p>
-            <ul>
-              <li>Becado  por  parte  del estado peruano debido por alto rendimiento académico (RJ 981-2021-MINEDU/VMGI-PRONABEC-OBE).</li>
-              <!--<li>(123) 456-7891</li>
-              <li>alice.barkley@example.com</li>-->
-            </ul>
-            </p>
+            <p class="edu-date">Ago. 2017 — Ago. 2022</p>
+            <p>Becado por el estado peruano por alto rendimiento académico (RJ 981-2021-MINEDU/VMGI-PRONABEC-OBE).</p>
           </div>
-          <div class="resume-item pb-0">
-            <h4>Instituto Cultural Peruano Norteamericano (ICPNA)</h4>
-            <img src="assets/img/portfolio/icpna_logo.png" width="65" height="65" >
-            <h5>Jun.2020 – Actualidad.</h5>
-            <!--<p><em>Jun.2020 – Actualidad.</em></p>-->
-            <p>
-            <ul>
-              <li>Estudiante de Lengua y literature inglesa.</li>
-              <!--<li>(123) 456-7891</li>
-              <li>alice.barkley@example.com</li>-->
-            </ul>
-            </p>
-          </div>
-
-          <h3 class="resume-title">Cursos y Certificaciones</h3>
-          <div class="resume-item">
-            <h4>SAA-C03 AWS CERTIFIED SOLUTIONS ARCHITECT - ASSOCIATE</h4>
-            <img src="assets/img/portfolio/aws_solutions_architect_associate.png" width="80" height="80" >
-            <h5>Ene. 2024</h5>
-            <p><em>Amazon Web Services</em></p> 
-            <p>Validando mi capacidad para diseñar y desplegar soluciones escalables y seguras en la nube de Amazon Web Services. Este logro destaca mi experiencia en arquitectura de soluciones en la nube y mi compromiso con la excelencia en la industria de la tecnología.</p>
-          </div>
-          <div class="resume-item">
-            <h4>CLF-02 AWS CERTIFIED CLOUD PRACTITIONER</h4>
-            <img src="assets/img/portfolio/aws_practitioner.png" width="80" height="80" >
-            <h5>Ene. 2024</h5>
-            <p><em>Amazon Web Services</em></p> 
-            <p>Confirmando mi comprensión básica de los servicios y principios fundamentales de la nube de Amazon Web Services. Este logro resalta mi compromiso con el aprendizaje y mi capacidad para trabajar en entornos de computación en la nube.</p>
-          </div>
-          <div class="resume-item">
-            <h4>DP-900 MICROSOFT AZURE FUNDAMENTALS</h4>
-            <img src="assets/img/portfolio/azure_data_fundamentals_badget.svg" width="80" height="80" >
-            <h5>Dic. 2023</h5>
-            <p><em>Microsoft Azure</em></p> 
-            <p>Validando mi comprensión fundamental de los servicios y conceptos clave de Microsoft Azure. Este logro demuestra mi capacidad para trabajar de manera efectiva con tecnologías en la nube y mi compromiso con el aprendizaje continuo en el campo de la informática en la nube.</p>
-          </div>
-          <div class="resume-item">
-            <h4>INGENIERIA DE DATOS CON MICROSOFT AZURE</h4>
-            <img src="assets/img/portfolio/smart_data_logo.jpeg" width="80" height="80" >
-            <h5>Jul. 2023 – Ago. 2023</h5>
-            <p><em>Smart Data</em></p> 
-            <p>Completé el curso de Ingeniería de Datos con Microsoft Azure, donde adquirí habilidades clave en el diseño, implementación y gestión de soluciones de datos en la nube utilizando tecnologías de Microsoft Azure. Aprendí a trabajar con servicios como Azure Synapse Analytics, Azure Data Factory, Azure Databricks entre otros para crear pipelines de datos eficientes, procesar y transformar datos a escala, y construir soluciones analíticas avanzadas.</p>
-          </div>
-          <div class="resume-item">
-            <h4>DATABRICKS LAKEHOUSE FUNDAMENTALS</h4>
-            <img src="assets/img/portfolio/databricks_logo.png" width="80" height="80" >
-            <h5>Feb. 2023 – Abr. 2023</h5>
-            <p><em>Databricks</em></p> 
-            <p>Culminé el curso aprendiendo los conceptos fundamentales de la plataforma Databricks Lakehouse. Este curso me enseñó a trabajar con diferentes tipos de datos, procesar grandes volúmenes de datos en lotes y en tiempo real, y aplicar técnicas de análisis y machine learning utilizando herramientas como Apache Spark y SQL. </p>
-          </div>
-          <div class="resume-item">
-            <h4>BIG DATA FUNDAMENTALS WITH PYSPARK</h4>
-            <img src="assets/img/portfolio/datacamp_logo.png" width="70" height="70" >
-            <h5>Ago. 2022 – Oct. 2022</h5>
-            <p><em>Datacamp</em></p>
-            <p>Aprendí sobre Apache Spark, un framework para procesamiento de Big Data, junto con su ecosistema que incluye Spark SQL, MLlib, GraphX y Spark Streaming. Aprendí sobre conceptos básicos como Clustered computing, parallel computing y distributed computing, y sobre los tipos de datos utilizados en Spark, como RDDs y dataframes. Interactué desarrollando laboratorios utilizando la shell de PySpark basada en Python para trabajar con estructuras de datos. Este curso me ha preparado para trabajar con grandes volúmenes de datos y aplicar técnicas avanzadas de análisis y machine learning en mi trabajo como ingeniero de datos.</p>
-          </div>
-          <div class="resume-item">
-            <h4>PYTHON PARA EL ANÁLISIS DE DATOS</h4>
-            <img src="assets/img/portfolio/dsrp_logo.png" width="60" height="60" >
-            <h5>Set. 2022 – Oct. 2022</h5>
-            <p><em>Data Science Research Perú</em></p>
-            <p>Aprendí a utilizar librerías para la manipulación y limpieza de datos como NumPy, Pandas, Matplotlib y Seaborn para el análisis y visualización de datos en Python. En este curso diseñé  el análisis exploratorio de datos en un dataset de encuesta realizada a usuarios de redes sociales para la elaboración de un modelo predictivo de clasificación del riesgo de sufrir depresión en usuarios de redes sociales.</p>
-          </div>
-          <div class="resume-item">
-            <h4>AIRFLOW IN PYTHON</h4>
-            <img src="assets/img/portfolio/datacamp_logo.png" width="70" height="70" >
-            <h5>Set. 2022 – Nov. 2022</h5>
-            <p><em>Datacamp</em></p>
-            <p>Culminé aprendiendo el funcionamiento de Apache Airflow, automatizar flujos de trabajo complejos con Python. Permitiéndome administrar y programar tareas, definiendo DAGs, conociendo l ainterfaz de usuario web, aprendiendo términos como tareas, scheduling, ejecutores, debugging, Troubleshooting entre otras cosas más.</p>
-          </div>
-          <div class="resume-item">
-            <h4>SQL SERVER PARA EL ANÁLISIS DE DATOS</h4>
-            <img src="assets/img/portfolio/datux_logo.png" width="60" height="60" >
-            <h5>Oct. 2020 – Ago. 2021</h5>
-            <p><em>Datux Perú</em></p>
-            <p>Adquirí habilidades avanzadas en SQL, aprendiendo a realizar consultas complejas y análisis de datos, utilizando funciones, consultas anidadas, vistas. Adquirí conceptos como Datawarehouse, a utilizer Integration Services para la integración y transformación de datos, diseñando y construyendo un Datamart para el análisis de información en un proyecto llamado “SUPERMAYORISTA”. Desarrollé habilidades en la gestión de la base de datos, procesos ETL de lotes de archivos bancarios. Creación de los dashboards interactivos para la toma de decisiones basada en análisis de datos.</p>
-          </div>
-          <div class="resume-item">
-            <h4>CURSO PROFESIONAL DE PYTHON</h4>
-            <img src="assets/img/portfolio/codigofacilito_logo.png" width="70" height="70" >
-            <h5>May. 2022 – Jun- 2022</h5>
-            <p><em>CódigoFacilito</em></p>
-            <p>Culminé conociendo las bases de la programación en Python, incluyendo variables, estructuras de control de flujo y funciones. Además, desarrollé habilidades en la creación y manejo de módulos y paquetes en Python.</p>
-          </div>
-          <div class="resume-item">
-            <h4>SCRUM FOUNDATION</h4>
-            <img src="assets/img/portfolio/certiprof_scrum_logo.png" width="70" height="70" >
-            <h5>Mar. 2022 – Mar. 2022</h5>
-            <p><em>CertiProf</em></p>
-            <p>Aprendí los fundamentos del marco de trabajo ágil Scrum, incluyendo los roles, eventos y artefactos. También se aborda cómo Scrum se puede aplicar en diferentes contextos de proyectos.</p>
-          </div>
-          <div class="resume-item">
-            <h4>DIPLOMADO EN BUSINESS INTELLIGENCE, ANALYTICS Y BIG DATA</h4>
-            <img src="assets/img/portfolio/agraria_logo.png" width="70" height="70" >
-            <h5>Oct 2021 - Ene. 2022</h5>
-            <p><em>Universidad Nacional Agraria La Molina</em></p>
-            <p>Adquirí conocimientos sobre el entorno, funcionamiento y ecosistema de Hadoop, incluyendo sus herramientas como Hive, Pig, HBase, Kafka, Flum, etc. Además, realicé laboratorios para experimentar con Hadoop y sus componentes, lo que me permitió consolidar mis habilidades en ingeniería de datos y tener una comprensión más profunda del análisis de big data.</p>
-          </div>
-          <div class="resume-item">
-            <h4>BUSINESS ANALYTICS PARA LA PROYECCIÓN DE LA GESTIÓN</h4> 
-            <img src="assets/img/portfolio/pucp_logo.png" width="60" height="60" >
-            <h5>Nov. 2021 – Dic. 2021</h5>
-            <p><em>Pontífica Universidad Católica del Perú</em></p>
-            <p>Adquirí conocimientos en la implementación de herramientas y técnicas de análisis de datos para la toma de decisiones empresariales.</p>
-          </div>
-          <div class="resume-item">
-            <h4>CURSO DE ESPECIALIZACIÓN DE EXCEL</h4> 
-            <img src="assets/img/portfolio/uni_logo.png" width="60" height="60" >
-            <h5>Ene. 2018 – Abr. 2018</h5>
-            <p><em>Sistemas UNI</em></p>
-            <p>Culminé aprendiendo a manejar de forma avanzada las funciones y herramientas dentro de Excel, incluyendo tablas dinámicas, macros y gráficos.</p>
-          </div>
-        </div>
-        <div class="col-lg-6">
-          <h3 class="resume-title">Experiencia Laboral</h3>
-          <div class="resume-item">
-            <h4>CLOUD DATA ENGINEER</h4>
-            <img src="assets/img/portfolio/interbank_logo.png" width="130" height="70" >
-            <h5>Nov. 2023 - Actualidad</h5>
-            <p><em>DW CONSULWARE S.A. (Cliente: Interbank S.A.)</em></p>
-            <p>
-            <ul>
-              <li>Realizar los procesos ETL en Teradata y la migración hacia AWS de las tablas involucradas dentro del proceso de Portafolio BP (Seguimiento Mora) del Comité de Cobranzas.</li>
-              <li>Dar continuidad al negocio, modernizando estructuras heredadas bajo los estándares internos que se manejan, optimizando así el proceso para impulsar mejoras significativas y automatizando su ejecución.</li>
-              <li>Estandarización de toda la lógica del negocio de Portafolio BP (Seguimiento Mora) e incorporación meticulosa de código que ayude a validar todas las fuentes de datos empleadas, consiguiendo que todo el procedimiento se ejecute de manera adecuada.</li>
-              <li>Coordinación y ejecución eficiente de Jobs críticos para garantizar la obtención de soluciones sólidas.</li>
-              <li>Solución efectiva de problemas, asegurando un flujo de datos fluido y confiable en entornos complejos.</li>
-              <li>Aseguramiento de la calidad y gobernanza de datos dentro de cada proceso implementado relacionado con el Comité de Cobranzas.</li>
-            </ul>
-            </p>
-          </div>
-          <div class="resume-item">
-            <h4>ANALISTA DE MIGRACION - BI</h4>
-            <img src="assets/img/portfolio/rimac-seguros.png" width="130" height="70" >
-            <h5>May. 2023 - Oct. 2023</h5>
-            <p><em>CHOUCAIR TESTING S.A. (Cliente: RIMAC Seguros y Reaseguros S.A.)</em></p>
-            <p>
-            <ul>
-              <li>Apliqué mis habilidades en ETL para desarrollar casos de pruebas utilizando scripts SQL en un entorno basado en cloud (BigQuery), mi enfoque se centró en la optimización al 100% de estos scripts; asegurando así la calidad, integridad y eficiencia de los procesos de transformación y extracción de datos. Contribuyendo significativamente a garantizar la confiabilidad de los datos utilizados en el proyecto en el que estuve involucrado.</li>
-              <li>Logré reducir en un 100% la cantidad de incidencias y errores en los datos, garantizando así la implementación exitosa de un nuevo entorno de BI dentro de nuestro data lake en GCP,  en cumplimiento con los rigurosos estándares de gobernanza de datos de RIMAC. Aprendiendo cómo gestionar y optimizar los flujos de datos dentro de un entorno altamente regulado.</li>
-            </ul>
-            </p>
-          </div>
-          <div class="resume-item">
-            <h4>PRACTICANTE DE SOPORTE A CLIENTES</h4>
-            <img src="assets/img/portfolio/america_movil_logo.webp" width="130" height="70" >
-            <h5>Set. 2022 - Abr. 2023</h5>
-            <p><em>América Móvil Perú SAC</em></p>
-            <p>
-            <ul>
-              <li>Gestión de casos críticos e incidencias en los aplicativos de la empresa en beneficio de la atención de los clientes. Dar seguimiento de las solicitudes y/o requerimientos atendidos con la finalidad de informar a los distintos canales de ventas el estatus final de las operaciones.</li>
-              <li>Apoyo en la atención de las demás gestiones que se realizan en el área, además de identificar y proponer oportunidades de mejora en los procesos que busquen optimizar y mejorar el servicio de validación. Asegurar la mejora continua de los procesos de automatización dentro del área.</li>
-            </ul>
-            </p>
-          </div>
-          <div class="resume-item">
-            <h4>ANALISTA JR. DE BASE DE DATOS</h4>
-            <img src="assets/img/portfolio/aspat_logo.png" width="70" height="70" >
-            <h5>May 2021 – Nov. 2021</h5>
-            <p><em>ASPAT PERÚ</em></p>
-            <p>
-            <ul>
-              <li>Implementé soluciones de mejora en la programación y bases de datos de la página web y ERP, lo que redujo drásticamente el 60% de incidencias y permitió un aumento del 50% en el ingreso de nuevos colaboradores, al mejorar la eficiencia en la gestión de datos. </li>
-              <li>Reduje la pérdida de información en un 80% a través de la normalización completa de las bases de datos, optimizándose para el análisis de los datos.</li>
-            </ul>
-            </p>
-          </div>
-          <div class="resume-item">
-            <h4>ANALISTA PROGRAMADOR SQL</h4>
-            <img src="assets/img/portfolio/ipromec_logo.jpg" width="80" height="70" >
-            <h5>Jul. 2020. – Dic. 2020.</h5>
-            <p><em>IPROMEC PERÚ SAC</em></p>
-            <p>
-            <ul>
-              <li>Cumplí al 100% con las fechas de entrega, realizando la documentación exitosa del Plan de Sistematización para el área de logística junto con la ayuda del gerente de la empresa. </li>
-              <li>Reduje los tiempos de almacenamiento de los gastos en un 50%, mediante la automatización completa de la administración de estos lo que llevo a beneficiarlos en un 90%, lo cual, a su vez, evitó la pérdida de información.</li>
-            </ul>
-            </p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section><!-- End Resume Section -->
-
-  <!-- ======= Services Section ======= -->
-  <section id="services" class="services">
-    <div class="container">
-
-      <div class="section-title">
-        <h2>Portafolio de Proyectos</h2>
-        <p>Mis Proyectos </p>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
-          <div class="icon-box">
-            <img src="assets/img/portfolio/dashboard_Supermayorista_editado.png" width="300" height="200" >
-            <!--<div class="icon"><i class="bx bx-file"></i></div>-->
-            <h4><a href="https://github.com/jegs08/Analisis_de_Datos_Supermayorista" target="_blank">Análisis de datos "Supermayorista"</a></h4>
-            <p>Creación de los dashboards interactivos con Power BI. Estas habilidades me permitieron mejorar mi comprensión en el manejo de grandes volúmenes de datos y en la toma de decisiones basada en análisis de datos. </p>
+          <div class="edu-card">
+            <img src="assets/img/portfolio/icpna_logo.png" alt="ICPNA" class="edu-logo">
+            <h4>ICPNA — Lengua y literatura inglesa</h4>
+            <p class="edu-date">Jun. 2020 — Actualidad</p>
+            <p>Instituto Cultural Peruano Norteamericano.</p>
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0">
-          <div class="icon-box">
-              <img src="assets/img/portfolio/ETL_Supermayorista_editado.png" width="300" height="200" >
-              <!--<div class="icon"><i class="bx bxl-dribbble"></i></div>-->
-              <h4><a href="https://github.com/jegs08/Ingenieria_de_Datos_Supermayorista" target="_blank">Procesamiento batch hacia Data Mart "Supermayorista" (ETL)</a></h4>
-              <p>Diseño y construcción de un Data Mart para el análisis de información en un proyecto llamado “SUPERMAYORISTA”. Desarrollé habilidades en la gestión de la base de datos, procesos ETL en Integration Services (SSIS) para la extracción, transformación y carga de datos de archivos de texto relacionados con transacciones bancarias. </p>
+        <div class="cert-grid reveal">
+          <div class="cert-card">
+            <img src="assets/img/portfolio/Azure_AI_Fundamentals.png" alt="AZURE" class="cert-logo">
+            <div>
+              <h4>Azure AI Fundamentals</h4>
+              <p class="cert-meta">Microsoft Azure · Jul. 2026</p>
+            </div>
           </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0">
-          <div class="icon-box">
-              <img src="assets/img/portfolio/BigData_sakila_films.png" width="300" height="200" >
-              <!--<div class="icon"><i class="bx bxl-dribbble"></i></div>-->
-              <h4><a href="https://github.com/jegs08/Ingenieria_de_Datos_HADOOP" target="_blank">Solución BigData "Sakila Films"</a></h4>
-              <p>Con este proyecto no solo buscaremos una solución en hadoop sino también el valor que se aporta al negocio, tiene la data de una empresa de Films llamada Sakila que hemos trabajado en hadoop (Sqoop,Hive,HDFS) en una herramienta de análisis y visualización como Power BI u alguna otra y mostrar indicadores de valor para el negocio.</p>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/Azure_Databricks_Data_Engineer_Associate.png" alt="AZURE" class="cert-logo">
+            <div>
+              <h4>Azure Databricks Data Engineer Associate</h4>
+              <p class="cert-meta">Microsoft Azure · May. 2026</p>
+            </div>
           </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-20">
-          <div class="icon-box">
-            <img src="assets/img/portfolio/eda_dsrp_editado.png" width="300" height="200" >
-            <!--<div class="icon"><i class="bx bx-tachometer"></i></div>-->
-            <h4><a href="https://github.com/jegs08/Analisis_Exploratorio_Datos_Redes_Sociales" target="_blank">Modelo predictivo de clasificación del riesgo de sufrir depresión en usuarios de redes sociales</a></h4>
-            <p>Se diseño el análisis exploratorio de datos(EDA) en un dataset resultante de encuesta realizada a usuarios de redes sociales durante catorce días para la elaboración de un modelo predictivo de clasificación del riesgo de sufrir depresión en usuarios de redes sociales, con la intención de identificar hallazgos importantes en relación al riesgo de sufrir depresión, luego de limpiar y clasificar la data en mención.</p>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/GitHub_Actions.png" alt="AZURE" class="cert-logo">
+            <div>
+              <h4>GitHub Actions</h4>
+              <p class="cert-meta">Microsoft Azure · May. 2026</p>
+            </div>
           </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-20">
-          <div class="icon-box">
-            <img src="assets/img/portfolio/Databricks_Trip_data.png" width="300" height="200" >
-            <!--<div class="icon"><i class="bx bx-tachometer"></i></div>-->
-            <h4><a href="https://github.com/jegs08/Ingenieria_de_Datos_Databricks" target="_blank">ETL con el uso de la herramienta "Databricks"</a></h4>
-            <p>Desarrollé un proyecto en Databricks utilizando Python para abordar desafíos de ingeniería de datos al trabajar con una fuente de datos en línea. Implementé soluciones de extracción, transformación y carga (ETL) para limpiar y preparar los datos de manera eficiente. Además, apliqué técnicas de procesamiento distribuido para manejar grandes volúmenes de datos, lo que resultó en un proceso de análisis más ágil y una toma de decisiones basada en datos más efectiva.</p>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/Databricks_Data_Engineer_Associate.png" alt="DATABRICKS" class="cert-logo">
+            <div>
+              <h4>Databricks Certified Data Engineer Associate</h4>
+              <p class="cert-meta">Databricks · Mar. 2026</p>
+            </div>
           </div>
-        </div>
-
-        <!--<div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="bx bx-world"></i></div>
-            <h4><a href="">Nemo Enim</a></h4>
-            <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis</p>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/spark_developer.png" alt="DATABRICKS" class="cert-logo">
+            <div>
+              <h4>Certified Associate Developer for Apache Spark</h4>
+              <p class="cert-meta">Databricks · Set. 2025</p>
+            </div>
           </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="bx bx-slideshow"></i></div>
-            <h4><a href="">Dele cardo</a></h4>
-            <p>Quis consequatur saepe eligendi voluptatem consequatur dolor consequuntur</p>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/Fabric_Data_Engineer_Associate.png" alt="AZURE" class="cert-logo">
+            <div>
+              <h4>Fabric Data Engineer Associate (DP-700)</h4>
+              <p class="cert-meta">Microsoft Azure · Jun. 2025</p>
+            </div>
           </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="bx bx-arch"></i></div>
-            <h4><a href="">Divera don</a></h4>
-            <p>Modi nostrum vel laborum. Porro fugit error sit minus sapiente sit aspernatur</p>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/aws_solutions_architect_associate.png" alt="AWS" class="cert-logo">
+            <div>
+              <h4>AWS Certified Solutions Architect – Associate (SAA-C03)</h4>
+              <p class="cert-meta">Amazon Web Services · Ene. 2024</p>
+            </div>
           </div>
-        </div>-->
-
-      </div>
-
-    </div>
-  </section><!-- End Services Section -->
-
-  <!-- ======= Portfolio Section ======= -->
-
-  <!-- ======= Contact Section ======= -->
-  <section id="contact" class="contact">
-    <div class="container">
-
-      <div class="section-title">
-        <h2>Contáctame</h2>
-        <p>Comunícate conmigo</p>
-      </div>
-
-      <div class="row mt-2">
-
-        <div class="col-md-6 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-map"></i>
-            <h3>Mi ciudad</h3>
-            <p>San Martín de Porres, Lima, Perú</p>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/aws_practitioner.png" alt="AWS" class="cert-logo">
+            <div>
+              <h4>AWS Certified Cloud Practitioner (CLF-C02)</h4>
+              <p class="cert-meta">Amazon Web Services · Ene. 2024</p>
+            </div>
           </div>
-        </div>
-
-        <div class="col-md-6 mt-4 mt-md-0 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-share-alt"></i>
-            <h3>Redes Sociales</h3>
-            <div class="social-links">
-              <a href="https://github.com/jegs08" class="github"><i class="bi bi-github"></i></a>
-              <!--<a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-              <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-              <a href="#" class="google-plus"><i class="bi bi-skype"></i></a>-->
-              <a href="https://www.linkedin.com/in/eduardo-galvan1208/" class="linkedin"><i class="bi bi-linkedin"></i></a>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/azure_data_fundamentals_badget.svg" alt="AZURE" class="cert-logo">
+            <div>
+              <h4>Microsoft Azure Fundamentals (DP-900)</h4>
+              <p class="cert-meta">Microsoft Azure · Dic. 2023</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/databricks_logo.png" alt="DATABRICKS" class="cert-logo">
+            <div>
+              <h4>Databricks Lakehouse Fundamentals</h4>
+              <p class="cert-meta">Databricks · Feb. — Abr. 2023</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/dsrp_logo.png" alt="DSRP" class="cert-logo">
+            <div>
+              <h4>Python para el análisis de datos</h4>
+              <p class="cert-meta">Data Science Research Perú · Set. — Oct. 2022</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/datacamp_logo.png" alt="DATACAMP" class="cert-logo">
+            <div>
+              <h4>Airflow in Python</h4>
+              <p class="cert-meta">DataCamp · Set. — Nov. 2022</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/datux_logo.png" alt="DATUX" class="cert-logo">
+            <div>
+              <h4>SQL Server para el análisis de datos</h4>
+              <p class="cert-meta">Datux Perú · Oct. 2020 — Ago. 2021</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/certiprof_scrum_logo.png" alt="CERTIPROF" class="cert-logo">
+            <div>
+              <h4>Scrum Foundation</h4>
+              <p class="cert-meta">CertiProf · Mar. 2022</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/agraria_logo.png" alt="UNALM" class="cert-logo">
+            <div>
+              <h4>Diplomado en BI, Analytics y Big Data</h4>
+              <p class="cert-meta">Universidad Nacional Agraria La Molina · Oct. 2021 — Ene. 2022</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <img src="assets/img/portfolio/pucp_logo.png" alt="PUCP" class="cert-logo">
+            <div>
+              <h4>Business Analytics para la proyección de la gestión</h4>
+              <p class="cert-meta">Pontificia Universidad Católica del Perú · Nov. — Dic. 2021</p>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="col-md-6 mt-4 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-envelope"></i>
-            <h3>Mi Email</h3>
-            <p>jegs081298@gmail.com</p>
+    <!-- ======= Contact ======= -->
+    <section class="section" id="contacto">
+      <div class="section-container section-container-narrow">
+        <h2 class="section-title reveal"><span class="section-num">06.</span> Contáctame</h2>
+        <p class="contact-lead reveal">
+          Siempre abierto a conversar sobre datos, proyectos en la nube o nuevas oportunidades.
+          Escríbeme y te responderé lo antes posible.
+        </p>
+
+        <div class="contact-grid reveal">
+          <a class="contact-card" href="mailto:jegs081298@gmail.com" id="email-link">
+            <i class="bi bi-envelope"></i>
+            <div>
+              <h3>Email</h3>
+              <p>jegs081298@gmail.com</p>
+            </div>
+          </a>
+          <div class="contact-card">
+            <i class="bi bi-geo-alt"></i>
+            <div>
+              <h3>Ubicación</h3>
+              <p>San Martín de Porres, Lima, Perú</p>
+            </div>
           </div>
-        </div>
+          <a class="contact-card" href="https://www.linkedin.com/in/eduardo-galvan1208/" target="_blank" rel="noopener">
+            <i class="bi bi-linkedin"></i>
+            <div>
+              <h3>LinkedIn</h3>
+              <p>/in/eduardo-galvan1208</p>
+            </div>
+          </a>
+          <a class="contact-card" href="https://github.com/jegs08" target="_blank" rel="noopener">
+            <i class="bi bi-github"></i>
+            <div>
+              <h3>GitHub</h3>
+              <p>/jegs08</p>
+            </div>
+          </a>
         </div>
       </div>
+    </section>
 
-    </div>
-  </section><!-- End Contact Section -->
+  </main>
 
-  <div class="credits">
-    <!-- All the links in the footer should remain intact. -->
-    <!-- You can delete the links only if you purchased the pro version. -->
-    <!-- Licensing information: https://bootstrapmade.com/license/ -->
-    <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/personal-free-resume-bootstrap-template/ -->
-    Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-  </div>
+  <footer class="footer">
+    <p>Diseñado y desarrollado por José Eduardo Galván Salvador.</p>
+    <p class="footer-year"></p>
+  </footer>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <button class="back-to-top" id="back-to-top" aria-label="Volver arriba">
+    <i class="bi bi-arrow-up"></i>
+  </button>
 
-  <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
-
 </body>
 
 </html>
